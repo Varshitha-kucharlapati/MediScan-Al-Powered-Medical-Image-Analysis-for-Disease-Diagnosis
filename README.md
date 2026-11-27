@@ -67,7 +67,3 @@ python -m pytest -q
 **Varshitha** — repository owner and maintainer.
 
 This repository contains an independent implementation of an eye-image classification prototype. No third-party project source files, private data, or pretrained model weights are bundled. Contributions and experimental results should be documented as they are completed.
-
-## Limitations
-
-Educational use only; not a medical device. Image validation does not establish that an upload is a suitable eye image. The classifier has no out-of-distribution detector and cannot diagnose or rule out disease. No trained weights or dataset are provided. This local prototype is not suitable for public deployment or patient workflows; production would require authentication, rate limits, security review, privacy compliance and independent clinical validation.
